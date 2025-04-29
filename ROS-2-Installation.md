@@ -18,5 +18,6 @@ sudo apt update && \
 sudo apt upgrade && \
 sudo apt install -y ros-foxy-desktop python3-argcomplete && \
 sudo apt install -y ros-dev-tools && \
-echo "source /opt/ros/foxy/setup.bash" >> ~/.bashrc
+echo "source /opt/ros/foxy/setup.bash" >> ~/.bashrc && \
+exec bash
 ```
