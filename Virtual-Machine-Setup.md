@@ -28,10 +28,10 @@ Go to [Ubuntu](https://ubuntu.com/download/alternative-downloads) and go to 20.0
 
 # Installing Ubuntu
 On VMware, click on create a new Virtual Machine, and upload you Ubuntu ISO into it
+You can leave the default settings and continue with installing ubuntu.
 ![image](https://github.com/user-attachments/assets/0b9fc2cb-9d6a-4a3c-a604-a69721c21c13)
 
 
-You can leave the default settings and continue with installing ubuntu.
 
 
 ## Server Install (Apple Silicon)
@@ -43,39 +43,39 @@ You can leave the default settings and continue with installing ubuntu.
 Once you boot, you will be in an interactive command line. Use your direction arrows and enter to navigate. Inputting text is still done through the keyboard as usual. Press Enter to move on, or the up and down arrows to select a different language.
 
 ![image](https://github.com/user-attachments/assets/0e02cad9-46c6-4a48-b2b2-53b17e518d2e)
-Here, we can select Ubuntu Server (minimized), or just Ubuntu Server.
+#### Here, we can select Ubuntu Server (minimized), or just Ubuntu Server.
 
 ![image](https://github.com/user-attachments/assets/3b1722fe-13dc-47e4-be78-c8d382fcbd07)
-On this screen, just leave the default settings and press enter.
-
+#### On this screen, just leave the default settings and press enter.
 
 ![image](https://github.com/user-attachments/assets/71dfc0ed-094f-498e-9bd5-8b679d50be37)
-On this screen, just leave the default settings and press enter.
+#### On this screen, just leave the default settings and press enter.
 
 ![image](https://github.com/user-attachments/assets/97c602fb-4dc9-4efe-b94f-7330980d5ab2)
-On this screen, just leave the default settings and press enter.
+#### On this screen, just leave the default settings and press enter.
 
 ![image](https://github.com/user-attachments/assets/a60f5011-71a4-47b2-a28b-5501cf144162)
-On this screen, just leave the default settings and press enter.
+#### On this screen, just leave the default settings and press enter.
 
 ![image](https://github.com/user-attachments/assets/fc561a8b-40a6-49e8-98b4-2a3c36e022a5)
-Enter the information needed. Make to sure to remember your Username and Password. You will need both to login.
+#### Enter the information needed. Make to sure to remember your Username and Password. You will need both to login.
 
 ![image](https://github.com/user-attachments/assets/9cc3bff6-468b-4028-86a6-8439a4100626)
-Skip Ubuntu pro.
+#### Skip Ubuntu pro.
 
 ![image](https://github.com/user-attachments/assets/ec2f6a46-78f0-4596-afa0-3e3a58d41efb)
-You can check to install openSSH now, which will prepare us for remote development later. Continute with installation and reboot the VM.
+#### You can check to install openSSH now, which will prepare us for remote development later. Continute with installation and reboot the VM.
 
 
 ![image](https://github.com/user-attachments/assets/c62d4f6c-c22b-4c6d-8bd7-e29429db1f02)
 
-Once you boot the VM again, enter your username, then press enter.
+#### Once you boot the VM again, enter your username, then press enter.
+
 ![image](https://github.com/user-attachments/assets/481b38f0-0049-4ff7-8a7e-f68c97b31af4)
 
-
+#### Now enter your password, and press enter
 ![image](https://github.com/user-attachments/assets/2924a694-c0cd-447d-ac64-2568e70051e8)
-Now enter your password, and press enter
+
 
 ### GUI Installation
 Run:
