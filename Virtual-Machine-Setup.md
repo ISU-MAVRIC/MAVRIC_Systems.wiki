@@ -1,3 +1,6 @@
+> [!NOTE]
+If you're using the provided `.devcontainer` setups, you do not need to do this. The containers are already preconfigured with all dependencies.
+
 # Downloading a VM
 You can download any VM you want, but we'll be using [VMware Fusion](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion) for MacOS here.
 
