@@ -3,7 +3,7 @@
 > [!NOTE]
 If you're using the provided `.devcontainer` setups, you do not need to do this. The containers are already preconfigured with all dependencies.
 
-Follow the instructions on the [ROS Documentation](https://docs.ros.org/en/foxy/Installation/Alternatives/Ubuntu-Development-Setup.html), of the same commands here
+Follow the instructions on the [ROS Documentation](https://docs.ros.org/en/foxy/Installation/Alternatives/Ubuntu-Development-Setup.html), or the same commands here
 
 On your VM, go to the terminal and run all of these commands at once to install ROS 2 Foxy. It will also source the ROS2 setup script into your bash automatically.
 
