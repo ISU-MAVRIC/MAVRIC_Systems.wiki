@@ -1,4 +1,0 @@
--- [Home](Home)
-- **Tutorials**
-  - [Virtual Machine Setup](Virtual Machine Setup)
-  - [Installing ROS and Dependencies](ROS2 and Dependencies)
