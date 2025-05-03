@@ -19,6 +19,11 @@ source install/setup.bash && \
 cd cysar/launch && \
 ros2 launch teleop.launch
 ```
+The following
+- `colcon build` builds the ROS project files
+- `source install/setup.bash` tells ROS that the current folder is the ROS Workspace
+- `cd cysar/launch` moves into the cysar launch folder
+- `ros2 launch teleop.launch` Tells ROS2 to launch the file, `teleop.launch`
 
 Now this will run ROS 2, it's okay if there are some errors with the `operator_interface.py`. As long as the program runs without quitting, is should work fine.
 
