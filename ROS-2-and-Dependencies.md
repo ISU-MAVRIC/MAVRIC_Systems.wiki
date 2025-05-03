@@ -1,6 +1,6 @@
 # Installing ROS 2 Foxy
 
-> [!NOTE]
+> [!TIP]
 If you're using the provided `.devcontainer` setups, you do not need to do this. The containers are already preconfigured with all dependencies.
 
 Follow the instructions on the [ROS Documentation](https://docs.ros.org/en/foxy/Installation/Alternatives/Ubuntu-Development-Setup.html), or the same commands here
