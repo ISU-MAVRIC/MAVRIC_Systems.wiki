@@ -44,3 +44,5 @@ cat ~/.ssh/id_ed25519.pub
 ```
 
 Now add your SSH key to the MAVRIC repository
+![Untitled](https://github.com/user-attachments/assets/56d22af9-7323-4e05-b909-3a7bd0e2b2e4)
+
