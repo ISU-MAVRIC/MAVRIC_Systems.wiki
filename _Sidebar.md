@@ -1,7 +1,5 @@
 # Directory
-
 ## Getting Started
-
 ### [Development Environment](Development-Environment)
 
 #### Virtual Machine Setup
