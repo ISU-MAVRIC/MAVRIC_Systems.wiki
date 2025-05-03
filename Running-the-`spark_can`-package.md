@@ -2,7 +2,7 @@
 This will cover launching a ROS project with a ROS 2 styled workspace
 
 >[!NOTE]
-This covers the specific SparkCAN package in the repository. You can follow the general steps for any ROS 2 styled workspace, but not with older, ROS 1 styled workspaces. This approach differs from launching the current, functional drive train implementation.
+This covers the specific SparkCAN package in the repository. You can follow the general steps for any ROS 2 styled workspace, but not with older, ROS 1 styled workspaces. This approach differs from launching the current, functional CySar drive train implementation.
 
 # Retrieving MAVRIC's ROS Workspace
 Clone the MAVRIC repository
