@@ -1,10 +1,10 @@
-> [!NOTE]
+> [!TIP]
 If you're using the provided `.devcontainer` setups, you do not need to do this. The containers are already preconfigured with all dependencies.
 
 # Downloading a VM
 You can download any VM you want, but we'll be using [VMware Fusion](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion) for MacOS here.
 
-> [!NOTE]
+> [!IMPORTANT]
 > For VMware, you'll need to create a Broadcom account and then look through your available downloads. VMware Fusion (for Mac) and Workstation (for Windows) Pro are free for personal and educational use. VMware is the choice for its cost, ease of use, and performance compared to other VM software.
 
 ## Go to [Broadcom](https://www.broadcom.com/) and register for an account
