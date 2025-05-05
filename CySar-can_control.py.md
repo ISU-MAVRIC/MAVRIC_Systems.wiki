@@ -26,4 +26,4 @@ This creates the node. It also creates a connection to the `SparkBus` and create
         """
         self.drive_control.set_velocity(msg)
 ```
-A call back function is called whenever data is received. In this case, this call back function is used when declaring the subscription in the previous part. This effectively means, the node subscribes (or listens) to data and automatically calls the callback function to update the `drive_control` velocity.
+A callback function is called whenever data is received. In this case, this callback function is used when declaring the subscription in the previous part. This effectively means the node subscribes (or listens) to data and automatically calls the callback function to update the `drive_control` velocity.
