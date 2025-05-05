@@ -1,4 +1,4 @@
-# [Directory](wiki)
+# [Directory](Home)
 ## Getting Started
 ### [Development Environment](Development-Environment)
 
