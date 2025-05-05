@@ -5,7 +5,7 @@ MAVRIC switched to a four-wheel drive train system recently, so the drive train 
 
 ## Change into the `CyTemp` directory
 This has the CySar work space in it.
-```
+```bash
 cd CyTemp
 ```
 
@@ -13,7 +13,7 @@ Now build and run the code:
 > [!IMPORTANT]
 The CySar workspace doesn't use a typically ROS 2 workspace, you must use this order of building, sourcing, and launching the CySar project.
 
-```
+```bash
 colcon build && \
 source install/setup.bash && \
 cd cysar/launch && \
@@ -32,12 +32,12 @@ Now this will run ROS 2, it's okay if there are some errors with the `operator_i
 Because we aren't using a GUI for this yet, we need to use the command line to tell the wheels to move. We do this by publishing messages, of type `DriveTrain.msg`, into the ROS topic, `drive_train'.
 
 Open a new terminal, and move into the `CyTemp` and source ROS again.
-```
+```bash
 source install/setup.bash
 ```
 
 Now use the command line  to publish messages to the Rover
-```
+```bash
 ros2 topic pub /drive_train cysar/msg/DriveTrain "{front_left: 0.1, front_right: 0.1, back_left: 0.1, back_right: 0.1}"
 ```
 
@@ -54,7 +54,7 @@ There is a large delay between running these commands and seeing the Rover's whe
 
 ## Verifying Published Messages
 You can verify that these messages are successfully sent by opening a new terminal, sourcing the workspace, and running:
-```
+```bash
 ros2 topic echo /drive_train
 ```
 
