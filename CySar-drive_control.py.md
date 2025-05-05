@@ -1,5 +1,5 @@
 # Introduction
-This class just sets up a communication to the Drive Train, using the `SparkCAN` library. The library enables communication to the SparkMax ESC the Rover uses.
+This helper class just sets up communication with the Drive Train, using the `SparkCAN` library. The library enables communication with the SparkMax ESC that the Rover uses.
 
 ## How it works
 
@@ -10,9 +10,12 @@ FRD = 6
 BLD = 1
 BRD = 3
 ```
-These a global variables that set the us which CAN ID each wheel has. In this case, the front left wheel has a CAN ID of `4`.
+These are global variables that hold each wheel's CAN ID. In this case, the front left wheel has a CAN ID of `4`.
 
-### Contructor
+> [!IMPORTANT]
+These function directly calls functions from MAVRIC's `SparkCAN` library. These have no ROS implementation, so they're not important to understand the ROS concepts of the project, and will not be explained.
+
+### Constructor
 ```Python
 def __init__(self, bus : SparkBus):
         self.bus = bus
