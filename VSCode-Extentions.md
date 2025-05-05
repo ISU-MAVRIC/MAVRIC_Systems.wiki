@@ -1,0 +1,31 @@
+>[!NOTE]
+These extensions are optional. If your using a dev container, these are pre-installed. Otherwise, VSCode will automatically recommend these extensions to install.
+
+```
+{
+  "recommendations": [
+    "ms-python.black-formatter",
+    "ms-vscode.cpptools",
+    "ms-vscode.cmake-tools",
+    "visualstudioexptteam.vscodeintellicode",
+    "ms-python.python",
+    "ms-python.debugpy",
+    "ms-iot.vscode-ros",
+    "redhat.vscode-xml"
+  ]
+}
+```
+
+# What the extensions do
+- `black-formatter` is a Python formatter
+- `cpptools` provide C/C++ support
+- `cmake-tools` provides CMake support
+- `vscodeintellicode` provides code completion
+- `python` provides Python support
+- `debugpy` provides debug support for Python
+- `ros` is an experimental extension that helps with autocompleting ROS code
+- `redhat.vscode-xml` provides improved XML support.
+
+
+
+
