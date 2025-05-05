@@ -31,5 +31,21 @@ If you're not using VMware, your VM might not automatically forward the IP and p
 
 
 # Installing the VS Code Extension
-Download the [remote SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) for VS Code.
+Download the [remote SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) for VS Code and click the following to add the remote connection.
+
+
+remote connection symbol in the left sidebar -> `+` symbol to add a new connection -> enter ssh connection block
+![Untitled 3](https://github.com/user-attachments/assets/9be39bf8-8fe9-44b8-ae00-19979b92a3c4)
+
+The format of the SSH command is:
+```bash
+ssh <username>@<IP Address>
+```
+
+After you enter the SSH command, it will ask for the password. Then, automatically set up VSCode server. After this, your connected to your VM and ready to develop remotely.
+
+> [!NOTE]
+Your extensions need to be reinstalled on the VM. They do not carry over from your local machine to your remote machine. You can see this in the extension menu when remotely connected.
+
+
 
