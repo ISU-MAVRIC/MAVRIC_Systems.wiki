@@ -1,5 +1,5 @@
 >[!NOTE]
-These extensions are optional. If your using a dev container, these are pre-installed. Otherwise, VSCode will automatically recommend these extensions to install.
+These extensions are optional. If you're using a dev container, these are pre-installed. Otherwise, VSCode will automatically recommend these extensions to install when you open a ROS workspace from this repository.
 
 ```
 {
