@@ -14,7 +14,8 @@ The format for declaring a message is: `<data type> <message name>`
 So a publishing command like:
 
 ```bash
-ros2 topic pub /drive_train cysar/msg/DriveTrain "{front_left: 0.1, front_right: 0.1, back_left: 0.1, back_right: 0.1}"
+ros2 topic pub /drive_train cysar/msg/DriveTrain \ 
+"{front_left: 0.1, front_right: 0.1, back_left: 0.1, back_right: 0.1}"
 ```
 
 Assigns the `front_left`, `front_right`, `back_left`, and `back_right` to a `float32` value of `0.1` in a message.
