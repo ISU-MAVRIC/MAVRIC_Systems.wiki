@@ -1,3 +1,6 @@
+> [!TIP]
+If you're using the provided `.devcontainer` setups, you do not need to do this. The containers are already preconfigured with all dependencies.
+
 # Introduction
 Instead of developing directly on a VM, you can use your local machine to connect and develop on your VM. The main limitation is that you cannot run GUI apps by default with this setup, but the overall development experience should be nicer.
 
