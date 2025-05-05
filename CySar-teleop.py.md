@@ -55,3 +55,26 @@ Syntax
 self.declare_parameter('max_speed', '1.0')
 ```
 This declares a parameter for our node. These parameters can affect the behavior of a node; in this case, it limits the maximum wheel speed to a value of `1.0`.
+
+## The `main` function:
+```Python
+def main(args=None):
+    rclpy.init(args=args)
+
+    # Create the node
+    teleop = Teleop()
+
+    # Run the node
+    rclpy.spin(teleop)
+
+    # Destroy it when done
+    teleop.destroy_node()
+    rclpy.shutdown()
+
+if __name__ == "__main__":
+    main()
+```
+
+Within every Python script, we typically declare a `main function` to initialize the node. The format shown here is a default format for initializing ROS, initializing and running a node, and destroying a node and ROS. We will not mention these `main` methods in the future, as they're trivial and in every node implementation.
+
+The `if __name__ == "__main__":` in the last couple of lines tells Python to only run the main function if directly running the Python script (and not using it as a library).
