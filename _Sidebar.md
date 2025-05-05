@@ -25,7 +25,7 @@
 - [Launch file](CySar-Launch-File)
 - [Custom Messages](CySar-Drive-Message)
 - Nodes, Publishers, Subscribers
-    - [telop.py](CySar-teleop.py)
+    - [teleop.py](CySar-teleop.py)
     - [drive_control.py](CySar-drive_control.py)
     - [can_control.py](CySar-can_control.py)
 - Build Process
