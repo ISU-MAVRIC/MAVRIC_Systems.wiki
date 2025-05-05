@@ -13,7 +13,7 @@ BRD = 3
 These are global variables that hold each wheel's CAN ID. In this case, the front left wheel has a CAN ID of `4`.
 
 > [!IMPORTANT]
-These function directly calls functions from MAVRIC's `SparkCAN` library. These have no ROS implementation, so they're not important to understand the ROS concepts of the project, and will not be explained.
+These methods directly call functions from MAVRIC's `SparkCAN` library. These have no ROS implementation, so they're not important to understand the ROS concepts of the project, and will not be explained.
 
 ### Constructor
 ```Python
