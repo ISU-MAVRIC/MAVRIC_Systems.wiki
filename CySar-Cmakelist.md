@@ -60,5 +60,5 @@ foreach(file ${src_files})
   endif()
 endforeach()
 ```
-This configures the installation. These essentially configure the installation of folders in the project as libraries, in this case, `SparkCAN_lib`. It maintained the structure and permissions of these libraries. Then it configures the installation of Python files that aren't libraries as executable to be run.
+This configures the installation. These essentially configure the installation of folders in the project as libraries, in this case, `SparkCAN_lib`. It maintains the structure and permissions of these libraries. Then it configures the installation of Python files that aren't libraries as executable to be run.
 
