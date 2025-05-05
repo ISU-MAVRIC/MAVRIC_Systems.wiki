@@ -9,9 +9,10 @@
 
 #### Dev Container Setup
 - [Setting up a Codespace](Using-Codespaces)
+- [Setting up a local dev container](Using-dev-containers-locally)
 
 #### VS Code Extensions
-- [Vscode Extentions](VSCode-Extentions)
+- [Vscode Extensions](VSCode-Extentions)
 
 ### Setting Up GitHub
 - [SSH Keys](GitHub-SSH-Keys)
