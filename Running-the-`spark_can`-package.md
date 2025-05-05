@@ -6,33 +6,33 @@ This covers the specific SparkCAN package in the repository. You can follow the 
 
 # Retrieving MAVRIC's ROS Workspace
 Clone the MAVRIC repository
-```
+```bash
 git clone https://github.com/ISU-MAVRIC/MAVRIC_Systems
 ```
 
 Then move into the Foxy Workspace
-```
+```bash
 cd ros2_ws_Foxy
 ```
 
 # Building and launching the project
 Build the project with:
-```
+```bash
 colcon build
 ```
 
 Then source the workspace
-```
+```bash
 source install/setup.bash
 ```
 
 Then install dependencies with ROSDEP, (this isn't always needed)
-```
+```bash
 rosdep install -i --from-path src --rosdistro foxy -y
 ```
 
 Now launch the project with the included launch file
-```
+```bash
 ros2 launch spark_can master_drive.launch.py
 ```
 
