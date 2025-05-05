@@ -2,7 +2,7 @@
 CySar uses an XML-based launch file based on ROS 1. This differs from Python-based launch files that are best practice for ROS 2.
 
 The format of launch files is simple and straight forward as follow:
-```
+```xml
 <launch>
   <node pkg="cysar" exec="teleop.py" name="teleop">
     <param name="max_speed" value="1.0"/>
