@@ -15,14 +15,16 @@ Now, your VM can act as a server you can SSH into. Now, get the IP address of yo
 ip addr
 ```
 
+![Untitled 4](https://github.com/user-attachments/assets/c0d4f9b4-bb61-4711-a652-b1da9e511fdc)
+
 and look for the line
 ```bash
-ens160
+<BROADCAST,MULTICAST,UP,LOWER_UP>
 ```
 
 and within that section, look for 
 ```bash
-inet 192.168.XX.XXX
+inet 192.168.XXX.XXX
 ```
 This is your IP address. Note that yours will be different, where `X` is any number.
 
@@ -34,7 +36,7 @@ If you're not using VMware, your VM might not automatically forward the IP and p
 Download the [remote SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) for VS Code and click the following to add the remote connection.
 
 
-remote connection symbol in the left sidebar -> `+` symbol to add a new connection -> enter ssh connection block
+**remote connection symbol in the left sidebar -> `+` symbol to add a new connection -> enter ssh connection block**
 ![Untitled 3](https://github.com/user-attachments/assets/9be39bf8-8fe9-44b8-ae00-19979b92a3c4)
 
 The format of the SSH command is:
