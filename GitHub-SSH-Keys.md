@@ -1,3 +1,6 @@
+> [!TIP]
+Alternatively, you can use GitHub for Desktop or the GitHub CLI to authenticate with OAuth.
+
 # Clone the MAVRIC Repository
 
 ```bash
