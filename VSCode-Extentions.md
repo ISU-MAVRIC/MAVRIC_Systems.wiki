@@ -23,7 +23,7 @@ These extensions are optional. If you're using a dev container, these are pre-in
 - `vscodeintellicode` provides code completion
 - `python` provides Python support
 - `debugpy` provides debug support for Python
-- `ros` is an experimental extension that helps with autocompleting ROS code
+- `rde-pack` is an experimental extension that helps your ROS Development Environment.
 - `redhat.vscode-xml` provides improved XML support.
 
 
