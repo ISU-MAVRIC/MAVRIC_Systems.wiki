@@ -10,7 +10,7 @@ These extensions are optional. If you're using a dev container, these are pre-in
     "visualstudioexptteam.vscodeintellicode",
     "ms-python.python",
     "ms-python.debugpy",
-    "ms-iot.vscode-ros",
+    "ranch-hand-robotics.rde-pack",
     "redhat.vscode-xml"
   ]
 }
