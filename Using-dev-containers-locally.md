@@ -8,6 +8,13 @@ If you're on Windows, you can use [Docker Desktop](https://www.docker.com/produc
 ## MacOS
 If you're on Mac, you can also use [Docker Desktop](https://www.docker.com/products/docker-desktop/), but it's recommended you use an alternative Docker engine, such as [OrbStack](https://orbstack.dev/) or [colima](https://github.com/abiosoft/colima) for better performance.
 
+# Installing Containers Extention
+To launch the containers in VScode, use the following extentions:
+```text
+ms-vscode-remote.remote-containers
+ms-azuretools.vscode-containers
+```
+
 # Launching the Container
 Now open the MAVRIC_Systems repository at the root directory. You should see the `.devcontainer` folder.
 
