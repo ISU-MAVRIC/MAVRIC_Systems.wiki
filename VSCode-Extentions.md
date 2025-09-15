@@ -11,7 +11,8 @@ These extensions are optional. If you're using a dev container, these are pre-in
     "ms-python.python",
     "ms-python.debugpy",
     "ranch-hand-robotics.rde-pack",
-    "redhat.vscode-xml"
+    "redhat.vscode-xml",
+    "ms-azuretools.vscode-containers"
   ]
 }
 ```
