@@ -11,8 +11,8 @@ If you're on Mac, you can also use [Docker Desktop](https://www.docker.com/produ
 # Installing Containers Extention
 To launch the containers in VScode, use the following extentions:
 ```text
-ms-vscode-remote.remote-containers
-ms-azuretools.vscode-containers
+"ms-vscode-remote.remote-containers",
+"ms-azuretools.vscode-containers"
 ```
 
 # Launching the Container
