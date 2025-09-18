@@ -40,6 +40,7 @@ Because we aren't using a GUI for this yet, we need to use the command line to t
 
 Open a new terminal, and move into the `CyTemp` and source ROS again.
 ```bash
+source /opt/ros/foxy/setup.bash
 source install/setup.bash
 ```
 
