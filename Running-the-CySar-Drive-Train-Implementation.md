@@ -30,7 +30,10 @@ The following
 Now this will run ROS 2, it's okay if there are some errors with the `operator_interface.py`. As long as the program runs without quitting, is should work fine.
 
  > [!IMPORTANT]
-If you're running this on the rover, make sure the `CAN` is up and running. See [Setting up the CAN Link](Setting-up-the-CAN-Link)
+If you're running this on the rover, make sure the `CAN` is up and running. See [Setting up the CAN Link](Setting-up-the-CAN-Link). Also make sure you using ROS 2 Foxy.
+```bash
+source /opt/ros/foxy/setup.bash
+```
 
 ## Moving the drive train
 Because we aren't using a GUI for this yet, we need to use the command line to tell the wheels to move. We do this by publishing messages, of type `DriveTrain.msg`, into the ROS topic, `drive_train`.
