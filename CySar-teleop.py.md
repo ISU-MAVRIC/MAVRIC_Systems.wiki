@@ -33,7 +33,7 @@ calls the super class constructor to create a ROS2 node. In this case, we name i
 self.drive_train = DriveTrain()
 self.mode : str = "Drive"
 ```
-Assigns a variable to the class instance within the constructor. In this case, `drive_train` is a variable assigned to an instance of the `DriveTrain()` class, which is a ROS `msg` we define, and the `self.` that precedes the assignment tells us that the variable belongs to our class.
+Assigns a variable to the class instance within the constructor. In this case, `drive_train` is a variable assigned to an instance of the `DriveTrain()` class, which is a ROS `msg` we defined, and the `self.` that precedes the assignment tells us that the variable belongs to our class.
 
 ### Publisher
 ```Python
