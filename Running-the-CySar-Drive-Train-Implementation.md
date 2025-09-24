@@ -45,7 +45,8 @@ source install/setup.bash
 
 Now use the command line  to publish messages to the Rover
 ```bash
-ros2 topic pub /drive_train cysar/msg/DriveTrain "{front_left: 0.1, front_right: 0.1, back_left: 0.1, back_right: 0.1}"
+ros2 topic pub /drive_train cysar/msg/DriveTrain \
+"{front_left: 0.1, front_right: 0.1, back_left: 0.1, back_right: 0.1}"
 ```
 
 > [!NOTE]
