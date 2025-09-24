@@ -18,8 +18,7 @@ The CySar workspace doesn't use a typically ROS 2 workspace, you must use this o
 ```bash
 colcon build && \
 source install/setup.bash && \
-cd cysar/launch && \
-ros2 launch teleop.launch
+ros2 launch cysar/launch/teleop.launch
 ```
 The following
 - `colcon build` builds the ROS project files
