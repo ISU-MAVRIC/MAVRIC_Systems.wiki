@@ -15,7 +15,7 @@ Now build and run the code:
 ```bash
 colcon build && \
 source install/setup.bash && \
-ros2 launch src/mavric_launch/launch/teleop.launch.py
+ros2 launch mavric_launch teleop.launch.py
 ```
 The following
 - `colcon build` builds the ROS project files
