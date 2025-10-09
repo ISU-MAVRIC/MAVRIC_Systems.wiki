@@ -20,8 +20,7 @@ ros2 launch mavric_launch teleop.launch.py
 The following
 - `colcon build` builds the ROS project files
 - `source install/setup.bash` tells ROS that the current folder is the ROS Workspace
-- `cd src/mavric_launch/launch` moves into the launch package and its launch file folder.
-- `ros2 launch teleop.launch.py` Tells ROS2 to launch the file, `teleop.launch.py`
+- `ros2 launch mavric_launch teleop.launch.py` Tells ROS2 to launch the file, `teleop.launch.py` in the package mavric_launch
 
 Now this will run ROS 2, it's okay if there are some errors with the `operator_interface.py`. As long as the program runs without quitting, is should work fine.
 
