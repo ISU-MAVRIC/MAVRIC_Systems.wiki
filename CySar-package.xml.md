@@ -1,5 +1,5 @@
 # Introduction
-The `package.xml` file defines the dependencies and build tools for a ROS project. The automatically generated one with every project is a good starting point, but may need to be augmented for the project. In the case for this project, is uses a auto generated one, with minimal modifications.
+The `package.xml` file defines the dependencies and build tools for a ROS project. The automatically generated one with every project is a good starting point, but may need to be augmented for the project. In the case for this project, it uses a auto generated one, with minimal modifications.
 
 # The Structure
 
