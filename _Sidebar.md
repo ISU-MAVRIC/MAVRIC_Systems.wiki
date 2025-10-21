@@ -1,4 +1,4 @@
-# [Directory](Home)
+# [Home](Home)
 
 ## [Development Environment](Development-Environment)
 
