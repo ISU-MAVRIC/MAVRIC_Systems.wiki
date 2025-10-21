@@ -1,21 +1,5 @@
 # [Directory](Home)
 ## Getting Started
-### [Development Environment](Development-Environment)
-
-#### Virtual Machine Setup
-- [Setting Up a Virtual Machine](Virtual-Machine-Setup)
-- [Installing ROS 2 Foxy, and Dependencies](ROS-2-and-Dependencies)
-- [Remote Development with VS Code Server](VSCode-Remote-SSH)
-
-#### [Dev Container Setup](About-dev-containers)
-- [Setting up a Codespace](Using-Codespaces)
-- [Setting up a local dev container](Using-dev-containers-locally)
-
-#### VS Code Extensions
-- [Vscode Extensions](VSCode-Extentions)
-
-### Setting Up GitHub
-- [SSH Keys](GitHub-SSH-Keys)
 
 ## Running ROS 2
 - [Running the `spark_can` package](Running-the-%60spark_can%60-package)
