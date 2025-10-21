@@ -6,15 +6,6 @@ https://github.com/jetsonhacks/jetson-orin-kernel-builder
 https://github.com/lucianovk/jetson-gs_usb-kernel-builder
 
 ## Setting Up gsusb CAN
-### Update canable to candlelight firmware
-https://canable.io/updater/canable1.html
-
-### Enable gsusb and CAN
-```
-sudo modprobe gs_usb && \
-sudo ip link set can0 type can bitrate 1000000 && \
-sudo ip link set up can0
-```
 
 ### Disable Jetsons Native GPIO CAN
 ```
@@ -29,6 +20,17 @@ sudo nano /etc/modprobe.d/blacklist-mttcan.conf
 and add,
 ```
 blacklist mttcan
+```
+You might need to reboot after this.
+
+### Update canable to candlelight firmware
+https://canable.io/updater/canable1.html
+
+### Enable gsusb and CAN
+```
+sudo modprobe gs_usb && \
+sudo ip link set can0 type can bitrate 1000000 && \
+sudo ip link set up can0
 ```
 
 
