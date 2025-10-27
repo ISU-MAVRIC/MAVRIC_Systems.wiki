@@ -41,7 +41,7 @@ source install/setup.bash
 
 Now use the command line  to publish messages to the Rover
 ```bash
-ros2 topic pub /drive_train src/mavric_msg/msg/DriveTrain \
+ros2 topic pub /drive_train mavric_msg/msg/DriveTrain \
 "{front_left: 0.1, front_right: 0.1, back_left: 0.1, back_right: 0.1}"
 ```
 
@@ -50,7 +50,7 @@ You can press `ctrl + c` to cancel a terminal process, so you can stop sending m
 
 The command tells ROS to publish to a topic, where
 - `/drive_train` is the topic
-- `src/mavric_msg/msg/DriveTrain` is the ROS msg type
+- `mavric_msg/msg/DriveTrain` is the ROS msg type
 - `"{front_left: 0.1, front_right: 0.1, back_left: 0.1, back_right: 0.1}"` Is the format of the msg
 
 > [!WARNING]
