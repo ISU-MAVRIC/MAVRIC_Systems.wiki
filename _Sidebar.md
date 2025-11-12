@@ -8,3 +8,4 @@
 - [CANable Link Setup](Setting-up-the-CAN-Link)
 - [CAN IDs](Drive-and-Arm-CAN-Specifications)
 - [Setting Up the Jetson-Orin-Nano](Setting-Up-the-Jetson-Orin-Nano)
+- [Jetson's I2C](Jetson-Orin-Nano-I2C)
