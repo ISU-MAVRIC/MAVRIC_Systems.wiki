@@ -1,9 +1,4 @@
 # Drive and Arm Specification
-
-Created by: Andrew
-Last updated time: October 23, 2025 7:53 PM
-Created at: October 20, 2025 3:22 AM
-
 ## CAN IDs
 
 ```python
