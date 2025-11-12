@@ -42,3 +42,23 @@ I2C is enabled by default, but you must have the `Jetson.GPIO` python library in
 pip3 install Jetson.GPIO
 ```
 
+
+## Static IP Setup
+```
+nmcli con show
+
+nmcli con mod "Wired connection 1" ipv4.method manual ipv4.addresses 192.168.1.50/24 ipv4.gateway 192.168.1.1 ipv4.dns "8.8.8.8 1.1.1.1"
+
+nmcli con up "Wired connection 1"
+```
+You can replace the IP, `192.168.1.50` as needed. You may want to avoid using the same IPs, such as `192.168.1.10` if you SSHed into our old TX2, as your computer will automatically reject the connection and warn you of a Man in The Middle attack. Delete your saved SSH profiles to fix it.
+
+### How to SSH
+```
+ssh mavric@mavric-desktop.local
+```
+or
+```
+ssh mavric@192.168.1.50
+```
+Username and Password is `mavric`
