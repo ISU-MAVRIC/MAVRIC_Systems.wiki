@@ -1,7 +1,7 @@
 # Installing ROS 2 Foxy
 
-> [!TIP]
-If you're using the provided `.devcontainer` setups, you do not need to do this. The containers are already preconfigured with all dependencies.
+> [!WARNING]
+MAVRIC primarily uses devcontainers. This information is not up to date and won't be updated.
 
 Follow the instructions on the [ROS Documentation](https://docs.ros.org/en/foxy/Installation/Alternatives/Ubuntu-Development-Setup.html), or the same commands here
 
