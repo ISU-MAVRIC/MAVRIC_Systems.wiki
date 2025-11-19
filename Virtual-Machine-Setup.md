@@ -1,5 +1,5 @@
-> [!TIP]
-If you're using the provided `.devcontainer` setups, you do not need to do this. The containers are already preconfigured with all dependencies.
+> [!WARNING]
+MAVRIC primarily uses devcontainers. This information is not up to date and won't be updated.
 
 # Downloading a VM
 You can download any VM you want, but we'll be using [VMware Fusion](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion) for MacOS here.
