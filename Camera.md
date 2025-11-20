@@ -1,5 +1,7 @@
 # Overview
 
+The MAVRIC rover utilizes a comprehensive camera system for navigation, hazard detection, and scientific operations. The system includes multiple cameras accessible via RTSP streams and web interfaces.
+
 # Camera Network Configuration
 
 The MAVRIC camera system operates on a dedicated network with the following IP assignments:
@@ -56,4 +58,10 @@ You should be prompted to enter a password: `mavric`
 `ffmpeg -rtsp_transport tcp -i rtsp://admin:mavric@192.168.1.65:8554/out.h265 \
     -f rawvideo -pix_fmt yuv420p - | vlc --demux rawvideo \
     --rawvid-fps 25 --rawvid-width 1920 --rawvid-height 1080 --rawvid-chroma I420 -`
+
+Replace the IP address (192.168.1.65) with the desired camera's IP as needed.
+
+`rtsp://admin:mavric@[CAMERA_IP]:8554/out.h265`
+
+
 
