@@ -5,9 +5,13 @@
 The MAVRIC camera system operates on a dedicated network with the following IP assignments:
 
 Mast Camera: 192.168.1.64
+
 Right Hazard Camera: 192.168.1.65
+
 Left Hazard Camera: 192.168.1.66
+
 Swab Camera: 192.168.1.67
+
 Luminometer Camera: 192.168.1.68
 
 # Camera Connectivity
