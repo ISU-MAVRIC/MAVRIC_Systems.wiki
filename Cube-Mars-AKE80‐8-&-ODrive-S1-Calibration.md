@@ -15,6 +15,8 @@ These are ODrive settings. You may use the GUI to configure them
 - Motor Lock-in spin current: 6a
 
 ## Encoder Configuration
+<img width="674" height="567" alt="image" src="https://github.com/user-attachments/assets/9fe5716d-311d-40b0-bb2f-897b28dd33cd" />
+
 You must build an enclosure to allign the ODrive S1's magnetic encoder sensor with the Cube Mars's magnet. Alternatively, you can use a ODrive OA1 or another encoder.
 
 It should:
